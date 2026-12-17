@@ -5,10 +5,11 @@ Physics-informed data analysis without black boxes. Exploring Random Matrix Theo
 
 **Math Over Brute Compute: Spectral, Geometric & Conformal Methods for Complex Systems**
 
-[![GitHub release (latest by date)](https://shields.io)](https://github.com)
-[![GitHub All Releases](https://shields.io)](https://github.com)
-[![Language](https://shields.io)](#)
-[![Python](https://shields.io)](#)
+[![Book Release](https://img.shields.io/github/v/release/dailycodepython/WhiteBox-Math-Lab?label=Book%20Release&color=blue)](https://github.com/dailycodepython/WhiteBox-Math-Lab/releases/latest)
+[![PDF Downloads](https://img.shields.io/github/downloads/dailycodepython/WhiteBox-Math-Lab/total?label=PDF%20Downloads&color=brightgreen)](https://github.com/dailycodepython/WhiteBox-Math-Lab/releases/latest)
+[![Language](https://img.shields.io/badge/Book%20Language-Russian%20(RU)-orange)](#)
+[![Python](https://img.shields.io/badge/Python-3.10%2B%20%7C%20NumPy-3776AB?logo=python&logoColor=white)](#)
+
 
 ---
 
@@ -17,8 +18,8 @@ Physics-informed data analysis without black boxes. Exploring Random Matrix Theo
 
 > **Философия проекта:** Вместо обучения непрозрачных нейросетей на тысячах зашумленных признаков мы сжимаем динамику сложной системы до шести фундаментальных геометрических, спектральных и топологических инвариантов. Каждый метод сопровождается строгой математической постановкой, блоком «Физическая интуиция» и эталонным кодом на чистом `NumPy` с синтетическими стресс-тестами.
 
-👉 **[Скачать PDF-версию книги (v1.0-book-ru)]([https://github.com](https://github.com/dailycodepython/WhiteBox-Math-Lab/releases/tag/v1.0-book-ru
-))** 
+👉 **[Скачать PDF-версию книги (v1.0-book-ru)](https://github.com)** *(или перейти на [страницу релиза](https://github.com))*
+
 
 ### Оглавление и структура методов
 
