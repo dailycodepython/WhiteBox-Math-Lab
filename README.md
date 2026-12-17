@@ -18,7 +18,8 @@ Physics-informed data analysis without black boxes. Exploring Random Matrix Theo
 
 > **Философия проекта:** Вместо обучения непрозрачных нейросетей на тысячах зашумленных признаков мы сжимаем динамику сложной системы до шести фундаментальных геометрических, спектральных и топологических инвариантов. Каждый метод сопровождается строгой математической постановкой, блоком «Физическая интуиция» и эталонным кодом на чистом `NumPy` с синтетическими стресс-тестами.
 
-👉 **[Скачать PDF-версию книги (v1.0-book-ru)](https://github.com)** *(или перейти на [страницу релиза](https://github.com))*
+👉 **[Скачать PDF-версию книги (v1.0-book-ru)](https://github.com/dailycodepython/WhiteBox-Math-Lab/releases/download/v1.0-book-ru/whitebox_math_book_PRINT_A4_sig16.pdf)** *(или перейти на [страницу релиза](https://github.com/dailycodepython/WhiteBox-Math-Lab/releases/tag/v1.0-book-ru))*
+
 
 
 ### Оглавление и структура методов
