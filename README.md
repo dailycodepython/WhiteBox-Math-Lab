@@ -1,5 +1,40 @@
-# WhiteBox-Math-Lab
+# 🔬 White-Box Math Lab
+
 Physics-informed data analysis without black boxes. Exploring Random Matrix Theory, Spectral Graph Theory, Hodge Decomposition, Koopman Operators, and Information Geometry.
+
+
+**Math Over Brute Compute: Spectral, Geometric & Conformal Methods for Complex Systems**
+
+[![GitHub release (latest by date)](https://shields.io)](https://github.com)
+[![GitHub All Releases](https://shields.io)](https://github.com)
+[![Language](https://shields.io)](#)
+[![Python](https://shields.io)](#)
+
+---
+
+## 📘 Книга: «Математика против грубой силы» (PDF, RU)
+*Спектральные, геометрические и конформные методы анализа сложных систем (Санкт-Петербург, 2026)*
+
+> **Философия проекта:** Вместо обучения непрозрачных нейросетей на тысячах зашумленных признаков мы сжимаем динамику сложной системы до шести фундаментальных геометрических, спектральных и топологических инвариантов. Каждый метод сопровождается строгой математической постановкой, блоком «Физическая интуиция» и эталонным кодом на чистом `NumPy` с синтетическими стресс-тестами.
+
+👉 **[Скачать PDF-версию книги (v1.0-book-ru)](https://github.com)** *(или перейти на [страницу релиза](https://github.com))*
+
+### Оглавление и структура методов
+
+| Глава | Тема и математический аппарат | Ключевые инварианты и алгоритмы |
+| :--- | :--- | :--- |
+| **Глава 1** | **Теория случайных матриц (RMT)** | Закон Марченко–Пастура, край Трейси–Уидома, резольвента Стилтьеса (RIE), $\text{IPR}(v_i)$, $\Delta\text{AR}$ |
+| **Глава 2** | **Спектральная теория графов** | Дискретное внешнее исчисление (DEC), 1-лапласиан $L_1$, разложение Гельмгольца–Ходжа ($f_{\text{grad}}, f_{\text{curl}}, h$) |
+| **Глава 3** | **Оператор Купмана и DMD** | Линеаризация в пространстве наблюдаемых, алгоритм Exact DMD, спектр устойчивости $\max \Re(\omega_j)$ |
+| **Глава 4** | **Информационная геометрия** | Метрика Фишера–Рао $g_{ij}(\theta)$, геометрия Пуанкаре, скорость Фишера $v_{\text{Fisher}}$, дивергенции Брэгмана |
+| **Глава 5** | **Тензорные сети (MPS / TT)** | Преодоление проклятия размерности, алгоритм TT-SVD, энтропия запутанности фон Неймана $S_{\text{vN}}$ |
+| **Глава 6** | **Конформное предсказание** | Split Conformal Prediction, адаптивный конформный вывод (ACI) при дрейфе распределений |
+| **Глава 7** | **Единая геометрия режимов** | Синтез шести инвариантов $z_t \in \mathbb{R}^6$, расстояние Махаланобиса и конформный детектор сдвигов $D_{\text{regime}}(t)$ |
+
+---
+
+## 💻 Reference Implementations & Labs
+*(Далее идет ваше существующее описание файлов и ноутбуков в репозитории)*
 
 
 > **Philosophy:** *Math over brute compute.* Exploring transparent, physics-informed, and geometric methods for complex data analysis — strictly without black-box neural networks or gradient boosting.
