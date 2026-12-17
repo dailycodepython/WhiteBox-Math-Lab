@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this book or reference implementations in your research, please cite it as below."
+authors:
+  - alias: "dailycodepython"
+    name: "White-Box Math Lab"
+title: "Математика против грубой силы: Спектральные, геометрические и конформные методы анализа сложных систем"
+version: 1.0.0
+date-released: 2026-12-17
+url: "https://github.com"
+keywords:
+  - random-matrix-theory
+  - hodge-decomposition
+  - koopman-operator
+  - information-geometry
+  - tensor-networks
+  - conformal-prediction
